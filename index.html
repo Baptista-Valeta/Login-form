@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="click">
+       <h2><b>Clique no botão para abrir o formulário</b></h2>
+       <!-- Botão para abrir o formulário de login modal -->
+       <button onclick="document.getElementById('id01').style.display='block';" style="width: 100px; border-radius: 5px;">Login</button>
+    </div>
+
+    <!-- O modal -->
+    <div id="id01" class="modal">
+        <span onclick="document.getElementById('id01').style.display='none'" class="close" title="Close Modal">&times;</span>
+
+        <form class="modal-content animate" action="/action_page.php">
+            <div class="imgcontainer">
+                <img src="imagem/img_avatar2.png" alt="Avatar" class="avatar">
+            </div>
+
+            <div class="container">
+                <label for="uname"><b>Username</b></label> <!-- tag <b>- Negrito -->
+                <input type="text" name="uname" placeholder="Insira seu nome" required>
+                
+                <!-- Texto da caixa password -->
+                <label for="psw"><b>Password</b></label>
+                <input type="password" placeholder="Insira sua password" name="psw" required>
+
+                <!-- button para mostrar senha -->
+                <label class="checkboxButton">
+                    <input type="checkbox" name="showPassword"> Show Password <!-- Para mostrar a password usa-se o evento "change" -->
+                </label>
+
+                <button type="submit">Login</button>
+                <label class="checkboxButton">
+                    <input type="checkbox" name="remember" checked> Remember me
+                </label>
+            </div>
+
+            <div class="container" style="background-color: #f1f1f1;">
+                <button type="button" onclick="document.getElementById('id01').style.display='none'" class="cancelbtn">Cancel</button>
+                <span class="psw">Forgot <a href="#">Password?</a></span>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

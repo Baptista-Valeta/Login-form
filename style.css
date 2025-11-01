@@ -1,0 +1,142 @@
+.click {
+   background: #ddd5d5;
+   padding: 20px;
+   text-align: center;
+}
+
+.click h2 {
+   background: linear-gradient(100deg, #ff4d4d, #4d79ff);
+   background-clip: text;
+   color: transparent;
+}
+
+/* Formulário com borda */
+form {
+    border: 3px solid #f1f1f1;
+}
+
+/* Entradas de largura total */
+input[type=text], input[type=password] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0px;
+    display: inline-block;
+    border: 1px solid #ccc;
+    box-sizing: border-box; /*Coloca itens lado a lado, mas permite controlo de dimensões */
+}
+
+/* Defina um estilo para todos os botões */
+button {
+    background-color: #04AA6D;
+    color: white;
+    padding: 14px 20px; /*14 = Cima/Baixo, 20 = Esquerda/Direita */
+    margin: 8px 0;
+    border: none; /* Elimina as bordas */
+    cursor: pointer;
+    width: 100%;
+}
+
+/* Adicione um efeito de foco nos botões */
+button:hover {
+    opacity: 0.8;
+}
+
+/* Estilo extra para o botão cancelar (vermelho) */
+.cancelbtn {
+    width: auto;
+    padding: 10px 18px;
+    background-color: #f44336;
+}
+
+/* Centralize a imagem do avatar dentro deste contêiner */
+.imgcontainer {
+    text-align: center;
+    margin: 24px 0 12px 0;
+}
+
+/* Imagem avatar */
+.avatar {
+    width: 40%;
+    border-radius: 50%;
+}
+
+/* Adiciona preenchimento nos containers */
+.container {
+    padding: 16px;
+}
+
+
+/* Texto esqueci a senha */
+span.psw {
+    float: right; /* Posiciona os elementos a direita do container */
+    padding: 16px;
+}
+
+/* Alterar estilos de extensão e botão cancelar em telas muito pequenas */
+@media screen and (max-width: 300px) {
+    span.psw {
+        display: block;
+        float: none;
+    }
+
+    .cancelbtn {
+        width: 100%;
+    }
+}
+
+/* O modal(fundo) */
+.modal {
+    display: none; /* Oculto por padrão */
+    position: fixed; /* Posição fixa */
+    z-index: 1; /* Fica no topo */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    /* background-color: rgb(0,0,0);  */
+    background-color: rgba(0,0,0,0.4);
+    padding-top: 60px;
+} 
+
+/* Conteúdo caixa/modal */
+.modal-content {
+    background: #fefefe;
+    margin: 5px auto; /* 15% do topo centralizado */
+    border: 1px solid #888;
+    width: 40%;
+}
+
+/* O botão fechar */
+.close {
+    /*Posicione-o no canto superior direito fora do modal */ 
+    position: absolute;
+    right: 25px;
+    top: 0;
+    color: #000;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.close:hover, .close:focus {
+    color: red;
+    cursor: pointer;
+}
+
+/* Adicionar animação de zoom */
+.animate {
+    -webkit-animation: animatezoom 0.6s;
+    animation: animatezoom 0.6s;
+}
+
+@keyframes animatezoom {
+    from{-webkit-transform: scale(0);}
+    to{-webkit-transform: scale(1);}
+}
+
+/* Palavras username e password, não selecionadas pelo usuário */
+b, .checkboxButton {
+    user-select: none   ;
+}
+
+  
